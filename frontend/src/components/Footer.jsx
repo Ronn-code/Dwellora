@@ -1,5 +1,5 @@
 
-
+import { LocateIcon, MapPin } from "lucide-react";
 
 
 function Footer(){
@@ -42,6 +42,12 @@ function Footer(){
                         </li>
                     </ul>
                 </div>
+            </div>
+            <div>
+                <button className="flex gap-2 bg-blue-300 rounded-lg py-2 px-6 my-4 hover:bg-blue-400 transition">
+                    <MapPin size={18} className=""></MapPin>
+                    <span className="">Let's find you a home</span>
+                </button>
             </div>
             <div className="border-t border-slate-500 mt-10 pt-6">
                 <div className="flex flex-col md:flex-row justify-between items-center gap-4">
