@@ -3,7 +3,8 @@ import { useState } from 'react'
 import bd2 from "../images/bd2.jpg"
 import bd1 from "../images/bd1.jpg"
 import bd3 from "../images/bd3.jpg"
-import bd4 from "../images/bd4.jpg"
+
+import Footer from '../components/Footer'
 
 
 
@@ -13,10 +14,16 @@ function Home(){
     const [area, setArea] = useState('')
     return(
         <div className="flex min-h-screen">
-            <aside className="hidden md:block w-56 min-h-screen shrink-0 bg-slate-900">
+            <aside className="fixed hidden md:flex flex-col
+                            top-0
+                            left-0
+                            h-screen
+                            w-64
+                            overflow-hidden
+                          bg-slate-700">
                 <div className="flex gap-4 pl-4 mt-6 mb-6">
                     <Building2 size={28} color='white'/>
-                    <h1 className="text-2xl font-bold text-blue-300">RentNow</h1>
+                    <h1 className="text-2xl font-bold text-blue-300">Dwellora</h1>
                 </div>
                 <div>
                     <div className='text-blue-300 font-medium text-[12px] pb-2 px-4 pt-4 '>
@@ -59,7 +66,7 @@ function Home(){
                     </div>
                 </div>
             </aside>
-            <main className='bg-slate-100 flex-1 min-w-0'>
+            <main className='bg-slate-100 w-full md:ml-64 md:w-[calc(100%-16rem)] flex-1 min-w-0'>
                 <div className='flex items-center justify-end
                  gap-4 px-4 sm:px-6 lg:px-10 py-5'>
                     <div>
@@ -310,7 +317,7 @@ function Home(){
                     </div>
                     <div>
                         <h2 className='text-slate-700 mb-4 text-lg lg:text-xl'>Recent Activity</h2>
-                        <div className='border border-slate-200 shadow-sm max-w-sm lg:w-72  rounded-lg '>
+                        <div className='border border-slate-200 shadow-sm mb-4 max-w-sm lg:w-72  rounded-lg '>
                             <div className='pl-4 py-4'>
                                 <div className='flex gap-4'>
                                     <Eye size={20} className='text-slate-500'></Eye>
@@ -346,6 +353,7 @@ function Home(){
                         </div>
                     </div>
                 </div>
+                <Footer/>
             </main>
         </div>
     )
