@@ -21,65 +21,66 @@ function Home(){
                             w-64
                             overflow-hidden
                           bg-slate-700">
-                <div className="flex gap-4 pl-4 mt-6 mb-6">
-                    <Building2 size={28} color='white'/>
-                    <h1 className="text-2xl font-bold text-blue-300">Dwellora</h1>
+                <div className="flex gap-4 pl-4 mt-6 mb-6 ">
+                    <Building2 size={24} className='text-blue-200'/>
+                    <h1 className="text-xl font-bold text-slate-800">Dwell<span className='text-white'>Ora</span></h1>
                 </div>
                 <div>
-                    <div className='text-blue-300 font-medium text-[12px] pb-2 px-4 pt-4 '>
+                    <div className='text-blue-300 font-medium text-[12px] pb-2 px-4 pt-8 '>
                         <h2>MENU</h2>
                     </div>
                     <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
-                        <LayoutDashboard size={24} color='white' strokeWidth={1}/>
+                        <LayoutDashboard size={20} color='white' strokeWidth={1}/>
                         <span className='text-white'>Dashboard</span>
                     </div>
+                    
                     <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
-                        <Search size={24} color='white' strokeWidth={1}/>
-                        <span className='text-white'>Find a house</span>
-                    </div>
-                    <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
-                        <Heart size={24} color='white' strokeWidth={1}/>
+                        <Heart size={20} color='white' strokeWidth={1}/>
                         <span className='text-white'>Favorites</span>
                     </div>
                     <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
-                        <Clock size={24} color='white' strokeWidth={1}/>
+                        <Clock size={20} color='white' strokeWidth={1}/>
                         <span className='text-white'>Recently viewed</span>
                     </div>
-                    <div className='text-blue-300 font-medium text-[12px] pb-2 px-4 pt-12'>
+                    <div className='text-blue-300 font-medium text-[12px] pb-2 px-4 pt-18'>
                         <h2>ACCOUNT</h2>
                     </div>
                     <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
-                        <UserRound size={24} color='white' strokeWidth={1}/>
+                        <UserRound size={20} color='white' strokeWidth={1}/>
                         <span className='text-white'>My Profile</span>
                     </div>
                     <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
-                        <Settings size={24} color='white' strokeWidth={1}/>
+                        <Settings size={20} color='white' strokeWidth={1}/>
                         <span className='text-white'>Settings</span>
                     </div>
                     <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
-                        <Headset size={24} color='white' strokeWidth={1}/>
+                        <Headset size={20} color='white' strokeWidth={1}/>
                         <span className='text-white'>Help & Support</span>
                     </div>
-                    <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
-                        <LogOut size={24} color='white' strokeWidth={1}/>
+                    <div className='flex items-center gap-4 py-12 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
+                        <LogOut size={20} color='white' strokeWidth={1}/>
                         <span className='text-white'>LogOut</span>
                     </div>
                 </div>
             </aside>
             <main className='bg-slate-100 w-full md:ml-64 md:w-[calc(100%-16rem)] flex-1 min-w-0'>
                 <div className='flex items-center justify-end
-                 gap-4 px-4 sm:px-6 lg:px-10 py-2'>
+                 gap-3 px-4 sm:px-6 lg:px-10 py-2'>
                     <div>
-                        <Bell size={20} color='black' strokeWidth={2}/>
+                        <div className='bg-blue-100 rounded-full p-2 flex items-center justify-center'>
+                            <Bell size={16} className='text-blue-400'></Bell>
+                        </div>
                     </div>
                     <div className='flex gap-2'>
-                        <User size={20} color='black' strokeWidth={2}/>
-                        <span>Naomi</span>
+                        <div className='bg-gray-300 rounded-full p-2 flex items-center justify-center'>
+                            <UserRound size={16} className='text-gray-700'></UserRound>
+                        </div>
+                        <span>Darker</span>
                     </div>
                 </div>
-                <div className='px-4 sm:px-6 lg:px-10 pt-4'>
+                <div className='px-4 sm:px-6 lg:px-10 pt-12 lg:pt-8'>
                     <h1 className='text-blue-300 text-base
-                    md:text-xl font-semibold pb-2'>Welcome Back, Naomi !</h1>
+                    md:text-xl font-semibold pb-2'>Welcome Back, Darker !</h1>
                     <h3 className='text-sm sm:text-base 
                     lg:text-lg text-slate-700'>Find your perfect home, easily and securely </h3>
                 </div>
