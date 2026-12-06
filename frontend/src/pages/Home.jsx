@@ -31,35 +31,38 @@ function Home(){
                     </div>
                     <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
                         <LayoutDashboard size={20} color='white' strokeWidth={1}/>
-                        <span className='text-white'>Dashboard</span>
+                        <span className='text-white text-[15px]'>Dashboard</span>
                     </div>
-                    
+                    <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
+                        <Building2 size={20} color='white' strokeWidth={1}/>
+                        <span className='text-white text-[15px]'>Properties</span>
+                    </div>
                     <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
                         <Heart size={20} color='white' strokeWidth={1}/>
-                        <span className='text-white'>Favorites</span>
+                        <span className='text-white text-[15px]'>Favorites</span>
                     </div>
                     <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
                         <Clock size={20} color='white' strokeWidth={1}/>
-                        <span className='text-white'>Recently viewed</span>
+                        <span className='text-white text-[15px]'>Recently viewed</span>
                     </div>
                     <div className='text-blue-300 font-medium text-[12px] pb-2 px-4 pt-18'>
                         <h2>ACCOUNT</h2>
                     </div>
                     <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
                         <UserRound size={20} color='white' strokeWidth={1}/>
-                        <span className='text-white'>My Profile</span>
+                        <span className='text-white text-[15px]'>My Profile</span>
                     </div>
                     <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
                         <Settings size={20} color='white' strokeWidth={1}/>
-                        <span className='text-white'>Settings</span>
+                        <span className='text-white text-[15px]'>Settings</span>
                     </div>
                     <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
                         <Headset size={20} color='white' strokeWidth={1}/>
-                        <span className='text-white'>Help & Support</span>
+                        <span className='text-white text-[15px]'>Help & support</span>
                     </div>
-                    <div className='flex items-center gap-4 py-12 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
+                    <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
                         <LogOut size={20} color='white' strokeWidth={1}/>
-                        <span className='text-white'>LogOut</span>
+                        <span className='text-white text-[15px]'>LogOut</span>
                     </div>
                 </div>
             </aside>
@@ -75,7 +78,7 @@ function Home(){
                         <div className='bg-gray-300 rounded-full p-2 flex items-center justify-center'>
                             <UserRound size={16} className='text-gray-700'></UserRound>
                         </div>
-                        <span>Darker</span>
+                        <span className='text-sm pt-2'>Darker</span>
                     </div>
                 </div>
                 <div className='px-4 sm:px-6 lg:px-10 pt-12 lg:pt-8'>
@@ -223,10 +226,7 @@ function Home(){
                 </div>
                 <div className='flex flex-col mt-8 lg:mt-12 ml-4 md:ml-8 lg:ml-12 lg:flex-row lg:gap-4'>
                     <div>
-                        <div className='flex ml-16 md:ml-0 gap-44 lg:gap-88'>
-                            <h2 className='text-slate-700 font-semibold mb-4 text-base lg:text-lg'>Featured Properties</h2>
-                            <span className='text-sm italic cursor-pointer underline text-blue-400'>View all</span>
-                        </div>
+                        <h2 className='ml-16 md:ml-0 text-slate-700 font-semibold mb-4 text-base lg:text-lg'>Featured Properties</h2>
                         <section className='flex flex-col gap-4 mb-4 lg:mb-6  lg:flex-row lg:gap-4'>
                         <div className='bg-white
                                         rounded-lg
