@@ -171,7 +171,7 @@ function Home(){
                                 mt-12
                                 px-6
                                 py-2
-                                ml-10 md:ml-0
+                                ml-14 md:ml-0
                                 w-md
                                 lg:w-72
                                 rounded-xl
