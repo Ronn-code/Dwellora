@@ -171,7 +171,7 @@ function Home(){
                                 mt-12
                                 px-6
                                 py-2
-                                ml-4
+                                ml-10 md:ml-0
                                 w-md
                                 lg:w-72
                                 rounded-xl
@@ -222,7 +222,7 @@ function Home(){
                 </div>
                 <div className='flex flex-col mt-8 lg:mt-12 ml-4 md:ml-8 lg:ml-12 lg:flex-row lg:gap-4'>
                     <div>
-                        <div className='flex gap-60 lg:gap-88'>
+                        <div className='flex ml-16 md:ml-0 gap-44 lg:gap-88'>
                             <h2 className='text-slate-700 mb-4 text-lg lg:text-xl'>Featured Properties</h2>
                             <span className='text-sm italic cursor-pointer underline text-blue-400'>View all</span>
                         </div>
@@ -323,7 +323,7 @@ function Home(){
                         </section>
                     </div>
                     <div>
-                        <h2 className='text-slate-700  mb-4 text-lg lg:text-xl'>Recent Activity</h2>
+                        <h2 className='text-slate-700 ml-16 md:ml-0 mb-4 text-lg lg:text-xl'>Recent Activity</h2>
                         <div className='border border-slate-200 shadow-sm mb-4 max-w-sm ml-16 md:ml-0 lg:w-72  rounded-lg '>
                             <div className='pl-4 py-4'>
                                 <div className='flex gap-4'>
