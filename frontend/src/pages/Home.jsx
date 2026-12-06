@@ -176,11 +176,14 @@ function Home(){
                                 lg:w-72
                                 rounded-xl
                                 shadow-sm'>
-                        <div className='flex gap-64 lg:gap-40'>
-                            <House size={20} color='green'></House>
-                            <span className='text-gray-600 font-bold text-xl'>245</span>
+                        <div className='flex gap-74 lg:gap-40'>
+                            <div className='bg-green-100 rounded-full p-3 flex items-center justify-center'>
+                                <House size={20} color='green'></House>
+                            </div>
+                            <span className='text-gray-600 font-bold text-xl pt-4'>120</span>
                         </div>
                         <h2 className='pt-2 text-base md:text-lg'>Available house</h2>
+                        
                     </section>
                     <section className=' bg-white
                                 lg:mt-12
@@ -191,9 +194,11 @@ function Home(){
                                 lg:w-72
                                 rounded-xl
                                 shadow-sm'>
-                        <div className='flex gap-64 lg:gap-40'>
-                            <Heart size={20} color='gold'></Heart>
-                            <span className='text-gray-600 font-bold text-xl'>245</span>
+                        <div className='flex gap-74 lg:gap-40'>
+                            <div className='bg-red-100 rounded-full p-3 flex items-center justify-center'>
+                                <Heart size={20} color='red'></Heart>
+                            </div>
+                            <span className='text-gray-600 font-bold text-xl pt-4'>15</span>
                         </div>
                         <h2 className='pt-2 text-base md:text-lg'>Saved properties</h2>
                     </section>
@@ -206,16 +211,18 @@ function Home(){
                                 lg:w-72
                                 rounded-xl
                                 shadow-sm'>
-                        <div className='flex gap-64 lg:gap-40'>
-                            <CalendarCheck size={20} color='purple'></CalendarCheck>
-                            <span className='text-gray-600 font-bold text-xl'>245</span>
+                        <div className='flex gap-74 lg:gap-40'>
+                            <div className='bg-blue-100 rounded-full p-3 flex items-center justify-center'>
+                                <CalendarCheck size={20} color='blue'></CalendarCheck>
+                            </div>
+                            <span className='text-gray-600 font-bold text-xl pt-4'>2</span>
                         </div>
                         <h2 className='pt-2 text-base md:text-lg'>My Bookings</h2>
                     </section>
                 </div>
                 <div className='flex flex-col mt-8 lg:mt-12 ml-4 md:ml-8 lg:ml-12 lg:flex-row lg:gap-4'>
                     <div>
-                        <div className='flex gap-32 lg:gap-72'>
+                        <div className='flex gap-52 lg:gap-88'>
                             <h2 className='text-slate-700 mb-4 text-lg lg:text-xl'>Featured Properties</h2>
                             <span className='text-sm italic cursor-pointer underline text-blue-400'>View all</span>
                         </div>
@@ -225,7 +232,7 @@ function Home(){
                                         overflow-hidden
                                         shadow-sm
                                         border border-slate-200
-                                        max-w-sm'>
+                                        max-w-sm ml-8 md:ml-0 '>
                             <div className='relative'>
                                 <img src={bd2}
                                      alt='Modern 2 bedroom house'
@@ -256,7 +263,7 @@ function Home(){
                                         overflow-hidden
                                         shadow-sm
                                         border border-slate-200
-                                        max-w-sm'>
+                                        max-w-sm ml-8 md:ml-0'>
                             <div className='relative'>
                                 <img src={bd1}
                                      alt='Modern 2 bedroom house'
@@ -287,7 +294,7 @@ function Home(){
                                         overflow-hidden
                                         shadow-sm
                                         border border-slate-200
-                                        max-w-sm'>
+                                        max-w-sm ml-8 md:ml-0'>
                             <div className='relative'>
                                 <img src={bd3}
                                      alt='Modern 2 bedroom house'
@@ -316,8 +323,8 @@ function Home(){
                         </section>
                     </div>
                     <div>
-                        <h2 className='text-slate-700 mb-4 text-lg lg:text-xl'>Recent Activity</h2>
-                        <div className='border border-slate-200 shadow-sm mb-4 max-w-sm lg:w-72  rounded-lg '>
+                        <h2 className='text-slate-700  mb-4 text-lg lg:text-xl'>Recent Activity</h2>
+                        <div className='border border-slate-200 shadow-sm mb-4 max-w-sm ml-8 md:ml-0 lg:w-72  rounded-lg '>
                             <div className='pl-4 py-4'>
                                 <div className='flex gap-4'>
                                     <Eye size={20} className='text-slate-500'></Eye>
