@@ -232,7 +232,7 @@ function Home(){
                                         overflow-hidden
                                         shadow-sm
                                         border border-slate-200
-                                        max-w-sm ml-8 md:ml-0 '>
+                                        max-w-sm ml-16 md:ml-0 '>
                             <div className='relative'>
                                 <img src={bd2}
                                      alt='Modern 2 bedroom house'
