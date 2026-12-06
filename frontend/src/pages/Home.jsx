@@ -78,8 +78,8 @@ function Home(){
                     </div>
                 </div>
                 <div className='px-4 sm:px-6 lg:px-10 pt-4'>
-                    <h1 className='text-blue-300 text-xl sm:text-2xl
-                    lg:text-3xl font-semibold pb-2'>Welcome Back, Naomi !</h1>
+                    <h1 className='text-blue-300 text-base
+                    md:text-xl font-semibold pb-2'>Welcome Back, Naomi !</h1>
                     <h3 className='text-sm sm:text-base 
                     lg:text-lg text-slate-700'>Find your perfect home, easily and securely </h3>
                 </div>
@@ -182,14 +182,14 @@ function Home(){
                             </div>
                             <span className='text-gray-600 font-bold text-xl pt-4'>120</span>
                         </div>
-                        <h2 className='pt-2 text-base md:text-lg'>Available house</h2>
+                        <h2 className='pt-2 text-base'>Available house</h2>
                         
                     </section>
                     <section className=' bg-white
                                 lg:mt-12
                                 px-6
                                 py-2
-                                ml-4
+                                ml-14 md:ml-0
                                 w-md
                                 lg:w-72
                                 rounded-xl
@@ -200,13 +200,13 @@ function Home(){
                             </div>
                             <span className='text-gray-600 font-bold text-xl pt-4'>15</span>
                         </div>
-                        <h2 className='pt-2 text-base md:text-lg'>Saved properties</h2>
+                        <h2 className='pt-2 text-base '>Saved properties</h2>
                     </section>
                     <section className=' bg-white
                                 lg:mt-12
                                 px-6
                                 py-2
-                                ml-4
+                                ml-14 md:ml-0
                                 w-md
                                 lg:w-72
                                 rounded-xl
@@ -217,13 +217,13 @@ function Home(){
                             </div>
                             <span className='text-gray-600 font-bold text-xl pt-4'>2</span>
                         </div>
-                        <h2 className='pt-2 text-base md:text-lg'>My Bookings</h2>
+                        <h2 className='pt-2 text-base'>My Bookings</h2>
                     </section>
                 </div>
                 <div className='flex flex-col mt-8 lg:mt-12 ml-4 md:ml-8 lg:ml-12 lg:flex-row lg:gap-4'>
                     <div>
                         <div className='flex ml-16 md:ml-0 gap-44 lg:gap-88'>
-                            <h2 className='text-slate-700 mb-4 text-lg lg:text-xl'>Featured Properties</h2>
+                            <h2 className='text-slate-700 font-semibold mb-4 text-base lg:text-lg'>Featured Properties</h2>
                             <span className='text-sm italic cursor-pointer underline text-blue-400'>View all</span>
                         </div>
                         <section className='flex flex-col gap-4 mb-4 lg:mb-6  lg:flex-row lg:gap-4'>
@@ -323,7 +323,7 @@ function Home(){
                         </section>
                     </div>
                     <div>
-                        <h2 className='text-slate-700 ml-16 md:ml-0 mb-4 text-lg lg:text-xl'>Recent Activity</h2>
+                        <h2 className='text-slate-700 ml-16 md:ml-0 mb-4 font-semibold text-base lg:text-lg'>Recent Activity</h2>
                         <div className='border border-slate-200 shadow-sm mb-4 max-w-sm ml-16 md:ml-0 lg:w-72  rounded-lg '>
                             <div className='pl-4 py-4'>
                                 <div className='flex gap-4'>
