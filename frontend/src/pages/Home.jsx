@@ -222,7 +222,7 @@ function Home(){
                 </div>
                 <div className='flex flex-col mt-8 lg:mt-12 ml-4 md:ml-8 lg:ml-12 lg:flex-row lg:gap-4'>
                     <div>
-                        <div className='flex gap-52 lg:gap-88'>
+                        <div className='flex gap-60 lg:gap-88'>
                             <h2 className='text-slate-700 mb-4 text-lg lg:text-xl'>Featured Properties</h2>
                             <span className='text-sm italic cursor-pointer underline text-blue-400'>View all</span>
                         </div>
@@ -263,7 +263,7 @@ function Home(){
                                         overflow-hidden
                                         shadow-sm
                                         border border-slate-200
-                                        max-w-sm ml-8 md:ml-0'>
+                                        max-w-sm ml-16 md:ml-0'>
                             <div className='relative'>
                                 <img src={bd1}
                                      alt='Modern 2 bedroom house'
@@ -294,7 +294,7 @@ function Home(){
                                         overflow-hidden
                                         shadow-sm
                                         border border-slate-200
-                                        max-w-sm ml-8 md:ml-0'>
+                                        max-w-sm ml-16 md:ml-0'>
                             <div className='relative'>
                                 <img src={bd3}
                                      alt='Modern 2 bedroom house'
@@ -324,7 +324,7 @@ function Home(){
                     </div>
                     <div>
                         <h2 className='text-slate-700  mb-4 text-lg lg:text-xl'>Recent Activity</h2>
-                        <div className='border border-slate-200 shadow-sm mb-4 max-w-sm ml-8 md:ml-0 lg:w-72  rounded-lg '>
+                        <div className='border border-slate-200 shadow-sm mb-4 max-w-sm ml-16 md:ml-0 lg:w-72  rounded-lg '>
                             <div className='pl-4 py-4'>
                                 <div className='flex gap-4'>
                                     <Eye size={20} className='text-slate-500'></Eye>
