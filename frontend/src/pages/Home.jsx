@@ -23,7 +23,7 @@ function Home(){
                           bg-slate-700">
                 <div className="flex gap-4 pl-4 mt-6 mb-6 ">
                     <Building2 size={24} className='text-blue-200'/>
-                    <h1 className="text-xl font-bold text-slate-800">Dwell<span className='text-white'>Ora</span></h1>
+                    <h1 className="text-xl font-bold text-blue-300">Dwell<span className='text-white'>Ora</span></h1>
                 </div>
                 <div>
                     <div className='text-blue-300 font-medium text-[12px] pb-2 px-4 pt-8 '>
