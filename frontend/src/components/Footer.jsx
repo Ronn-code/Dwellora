@@ -1,5 +1,6 @@
 
 import { LocateIcon, MapPin } from "lucide-react";
+import { Link } from "react-router-dom";
 
 
 function Footer(){
@@ -17,7 +18,7 @@ function Footer(){
                     <h3 className="text-white font-semibold mb-4">Explore</h3>
                     <ul className="space-y-3 text-sm text-slate-300">
                         <li>
-                            <a href="#" className="hover:text-blue-300 transition">Browse Properties</a>
+                            <a href="/properties" className="hover:text-blue-300 transition">Browse Properties</a>
                         </li>
                         <li>
                             <a href="#" className="hover:text-blue-300 transition">Saved Properties</a>
@@ -32,22 +33,23 @@ function Footer(){
                     <h3 className="text-white font-semibold mb-4">Support</h3>
                     <ul className="space-y-3 text-sm text-slate-300">
                         <li>
-                            <a href="#" className="hover:text-blue-300 transition">Help Desk</a>
+                            <a href="/" className="hover:text-blue-300 transition">Help Desk</a>
                         </li>
                         <li>
-                            <a href="#" className="hover:text-blue-300 transition">Contact Us</a>
+                            <a href="/" className="hover:text-blue-300 transition">Contact Us</a>
                         </li>
                         <li>
-                            <a href="#" className="hover:text-blue-300 transition">FAQs</a>
+                            <a href="/" className="hover:text-blue-300 transition">FAQs</a>
                         </li>
                     </ul>
                 </div>
             </div>
             <div>
+                <Link to='/properties'>
                 <button className="flex gap-2 bg-blue-300 rounded-lg py-2 px-6 my-4 hover:bg-blue-400 transition">
                     <MapPin size={18} className=""></MapPin>
                     <span className="">Let's find you a home</span>
-                </button>
+                </button></Link>
             </div>
             <div className="border-t border-slate-500 mt-10 pt-6">
                 <div className="flex flex-col md:flex-row justify-between items-center gap-4">

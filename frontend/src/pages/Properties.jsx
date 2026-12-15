@@ -1,6 +1,13 @@
 
-import { Building2, Bell,Search, UserCircle2, Menu, X } from "lucide-react";
+import { Building2, Bell,Search, MapPin, UserCircle2, Menu, X } from "lucide-react";
 import { useState } from "react";
+
+import { Link } from 'react-router-dom'
+import bd2 from "../images/bd2.jpg"
+import bd1 from "../images/bd1.jpg"
+import bd3 from "../images/bd3.jpg"
+
+import Footer from '../components/Footer'
 
 
 
@@ -13,7 +20,7 @@ function Properties(){
     const [area, setArea] = useState('')
 
     return(
-        <div className="bg-slate-100 h-screen">
+        <div className="bg-slate-100 min-h-screen">
 
             {/* Desktop View */}
 
@@ -23,7 +30,7 @@ function Properties(){
                     <h1 className="text-xl font-bold text-blue-400">Dwell<span className='text-slate-700'>Ora</span></h1>
                 </div>
                 <navbar className="hidden md:flex gap-4">
-                    <a href="#" className="hover:text-blue-300" >Home</a>
+                    <a href="/" className="hover:text-blue-300" >Home</a>
                     <a href="#" className="hover:text-blue-300">Properties</a>
                     <a href="#" className="hover:text-blue-300" >Contact us</a>
                 </navbar>
@@ -133,6 +140,54 @@ function Properties(){
                         </div>
                 </div>
             </section>
+            <div className="text-gray-700 pt-12 ml-8">
+                <span>Results 8 Houses</span>
+            </div>
+            <section className="flex flex-col gap-8 lg:flex-row mt-4 pb-12">
+                <div className="bg-white
+                                rounded-lg
+                                overflow-hidden
+                                shadow-sm
+                                border border-slate-200
+                                max-w-sm ml-16 md:ml-8 ">
+                    <div className="relative">
+                        <img src={bd2} alt="House" className="w-full h-48 object-cover"></img>
+                    </div>
+                    <div className="p-4">
+                        <h3 className='font-semibold text-base'>Modern 2 Bedroom House</h3>
+                        <div className='flex items-center gap-2 text-slate-500 text-sm mt-2'>
+                            <MapPin size={16}/>
+                            <span>Eastleigh, Machakos</span>
+                        </div>
+                        <div className='mt-3'>
+                            <h2 className='text-blue-300 font-bold text-base md:text-lg cursor-pointer hover:underline'>Ksh 25,000</h2>
+                            <span className='text-slate-500 text-xs'>Per month</span>
+                        </div>
+                    </div>                
+                </div>
+                <div className="bg-white
+                                rounded-lg
+                                overflow-hidden
+                                shadow-sm
+                                border border-slate-200
+                                max-w-sm ml-16 md:ml-0 ">
+                    <div className="relative">
+                        <img src={bd1} alt="House" className="w-full h-48 object-cover"></img>
+                    </div>
+                    <div className="p-4">
+                        <h3 className='font-semibold text-base'>3 bedroom Bungalow House</h3>
+                        <div className='flex items-center gap-2 text-slate-500 text-sm mt-2'>
+                            <MapPin size={16}/>
+                            <span>Kameo, Machakos</span>
+                        </div>
+                        <div className='mt-3'>
+                            <h2 className='text-blue-300 font-bold text-base md:text-lg cursor-pointer hover:underline'>Ksh 42,000</h2>
+                            <span className='text-slate-500 text-xs'>Per month</span>
+                        </div>
+                    </div>                
+                </div>
+            </section>
+            <Footer/>
         </div>
     )
 }

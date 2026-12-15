@@ -1,5 +1,6 @@
 import { Search, LayoutDashboard, Clock, House, CalendarCheck, MapPin, LogOut, Heart, User, Headset, Settings, UserRound, Building2, Bell, Eye} from 'lucide-react'
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import bd2 from "../images/bd2.jpg"
 import bd1 from "../images/bd1.jpg"
 import bd3 from "../images/bd3.jpg"
@@ -35,7 +36,9 @@ function Home(){
                     </div>
                     <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
                         <Building2 size={20} color='white' strokeWidth={1}/>
+                        <Link to='/properties'>
                         <span className='text-white text-[15px]'>Properties</span>
+                        </Link>
                     </div>
                     <div className='flex items-center gap-4 py-4 px-4 hover:bg-slate-500 cursor-pointer h-12 rounded'>
                         <Heart size={20} color='white' strokeWidth={1}/>
