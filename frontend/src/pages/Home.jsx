@@ -1,5 +1,5 @@
-import { Search, LayoutDashboard, Clock, House, CalendarCheck, MapPin, LogOut, Heart, User, Headset, Settings, UserRound, Building2, Bell, Eye} from 'lucide-react'
-import { useState } from 'react'
+import { Search, LayoutDashboard, Clock, House, CalendarCheck, MapPin, LogOut, Heart,Menu, X, UserCircle2, Headset, Settings, UserRound, Building2, Bell, Eye} from 'lucide-react'
+import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import bd2 from "../images/bd2.jpg"
 import bd1 from "../images/bd1.jpg"
@@ -11,8 +11,25 @@ import Footer from '../components/Footer'
 
 function Home(){
 
+    const [menuOpen, setMenuOpen] = useState(false);
+
     const [houseSize, sethouseSize] = useState('')
     const [area, setArea] = useState('')
+
+    const [homes, setHomes] = useState([]);
+
+    useEffect (() => {
+        fetch('http://localhost:5000/api/homes')
+        .then(response => response.json())
+        .then(data => {
+            setHomes(data.homes);
+        })
+        .catch(error => {
+            console.error('Error fetching homes:', error);
+        });
+    }, []);
+
+
     return(
         <div className="flex min-h-screen">
             <aside className="fixed hidden md:flex flex-col
@@ -83,6 +100,32 @@ function Home(){
                         </div>
                         <span className='text-sm pt-2'>Darker</span>
                     </div>
+                    
+
+                    {/*} Mobile View */}
+                    
+                    <button 
+                        className="md:hidden text-slate-700"
+                        onClick={() => setMenuOpen(!menuOpen)}
+                        aria-label="Toggle menu">
+                                        
+                        {menuOpen ? <X size={20} className="" /> : <Menu size={26} />}
+                    </button>
+                    
+                    {/* Mobile Navigation */}
+                        {menuOpen && (
+                            <nav className="md:hidden flex flex-col gap-5 px-5 py-4 mt-1 bg-white shadow-sm">
+                                <a href="#" className="hover:text-blue-300" onClick={() => setMenuOpen(false)}>Home</a>
+                                <a href="/properties" className="hover:text-blue-300" onClick={() => setMenuOpen(false)}>Properties</a>
+                                <a href="#" className="hover:text-blue-300" onClick={() => setMenuOpen(false)}>Contact us</a>
+                    
+                                <div className="flex gap-4 items-center pt-3 border-t">
+                                    <Bell size={20} className="text-blue-400" />
+                                    <UserCircle2 size={20} className="text-gray-700" />
+                                </div>
+                            </nav>
+                        )}    
+
                 </div>
                 <div className='px-4 sm:px-6 lg:px-10 pt-12 lg:pt-8'>
                     <h1 className='text-blue-300 text-base
@@ -229,102 +272,41 @@ function Home(){
                 </div>
                 <div className='flex flex-col mt-8 lg:mt-12 ml-4 md:ml-8 lg:ml-12 lg:flex-row lg:gap-4'>
                     <div>
-                        <h2 className='ml-16 md:ml-0 text-slate-700 font-semibold mb-4 text-base lg:text-lg'>Featured Properties</h2>
-                        <section className='flex flex-col gap-4 mb-4 lg:mb-6  lg:flex-row lg:gap-4'>
-                        <div className='bg-white
-                                        rounded-lg
-                                        overflow-hidden
-                                        shadow-sm
-                                        border border-slate-200
-                                        max-w-sm ml-16 md:ml-0 '>
-                            <div className='relative'>
-                                <img src={bd2}
-                                     alt='Modern 2 bedroom house'
-                                     className='w-full h-48 object-cover
-                                     '/>
-                                <button className='absolute top-3 right-3
-                                                   bg-white rounded-full p-2
-                                                   shadow' >
-                                        <Heart size={20} className='text-slate-700 hover:text-red-500'/>            
-                                </button>    
-                            </div>
-                            <div className='p-4'>
-                                <h3 className='font-semibold text-base'>Modern 2 Bedroom House</h3>
-                                <div className='flex items-center gap-2
-                                                text-slate-500 text-sm mt-2'>
-                                    <MapPin size={16}/>
-                                    <span>Eastleigh, Machakos</span>
+                        <h2 className='ml-16 md:ml-0 text-slate-700 font-semibold mb-4 text-base lg:text-lg'>Featured Properties</h2>  
+                        <section className='flex flex-col gap-4 mb-4 lg:flex-row lg:gap-4'>
+                            {homes.slice(0,3).map((home) =>(
+                                <div
+                                    key={home.id}
+                                    className='bg-white rounded-lg overflow-hidden shadow-sm border border-slate-200
+                                                 max-w-sm'>
+                                    
+                                    <div className='relative'>
+                                        <img 
+                                            src={home.image_url}
+                                            alt={home.title}
+                                            className='w-full h-48 object-cover'/>
+                                        <button className='absolute top-3 right-3 bg-white rounded-full p-2 shadow'>
+                                            <Heart size={20} className='text-slate-700 hover:text-red-500'/>
+                                        </button>       
+                                    </div>
+                                    <div className='p-4'>
+                                        <h3 className='font-semibold text-base'> {home.title}</h3>
+                                        <div className='flex items-center gap-2 text-slate-500 text-sm mt-2'>
+                                             <MapPin size={16}/>
+                                             <span>{home.area}</span>
+                                        </div> 
+                                        <div className='mt-3'>
+                                            <h2 className='text-blue-300 font-bold text-base md:text-lg'>
+                                                Ksh {Number(home.rent).toLocaleString()}    
+                                            </h2>
+                                            <span className='text-slate-500 text-xs'>
+                                                Per month
+                                            </span>
+                                        </div>   
+                                    </div>         
                                 </div>
-                                <div className='mt-3'>
-                                    <h2 className='text-blue-300 font-bold text-base md:text-lg cursor-pointer hover:underline'>Ksh 25,000</h2>
-                                    <span className='text-slate-500 text-xs'>Per month</span>
-                                </div>
-                            </div>                
-                        </div>
-
-                        <div className='bg-white
-                                        rounded-lg
-                                        overflow-hidden
-                                        shadow-sm
-                                        border border-slate-200
-                                        max-w-sm ml-16 md:ml-0'>
-                            <div className='relative'>
-                                <img src={bd1}
-                                     alt='Modern 2 bedroom house'
-                                     className='w-full h-48  object-cover
-                                     '/>
-                                <button className='absolute top-3 right-3
-                                                   bg-white rounded-full p-2
-                                                   shadow' >
-                                        <Heart size={20} className='text-slate-700 hover:text-red-500'/>            
-                                </button>    
-                            </div>
-                            <div className='p-4'>
-                                <h3 className='font-semibold text-base'>Spacious On-compound House</h3>
-                                <div className='flex items-center gap-2
-                                                text-slate-500 text-sm mt-2'>
-                                    <MapPin size={16}/>
-                                    <span>Kameo, Machakos</span>
-                                </div>
-                                <div className='mt-3'>
-                                    <h2 className='text-blue-300 font-bold text-base md:text-lg cursor-pointer hover:underline'>Ksh 35,000</h2>
-                                    <span className='text-slate-500 text-xs'>Per month</span>
-
-                                </div>
-                            </div> 
-                        </div>
-                        <div className='bg-white
-                                        rounded-lg
-                                        overflow-hidden
-                                        shadow-sm
-                                        border border-slate-200
-                                        max-w-sm ml-16 md:ml-0'>
-                            <div className='relative'>
-                                <img src={bd3}
-                                     alt='Modern 2 bedroom house'
-                                     className='w-full h-48 object-cover
-                                     '/>
-                                <button className='absolute top-3 right-3
-                                                   bg-white rounded-full p-2
-                                                   shadow' >
-                                        <Heart size={20} className='text-slate-700 hover:text-red-500'/>            
-                                </button>    
-                            </div>
-                            <div className='p-4'>
-                                <h3 className='font-semibold text-base'>Elegant 3 Bedroom House</h3>
-                                <div className='flex items-center gap-2
-                                                text-slate-500 text-sm mt-2'>
-                                    <MapPin size={16}/>
-                                    <span>Miwani, Machakos</span>
-                                </div>
-                                <div className='mt-3'>
-                                    <h2 className='text-blue-300 font-bold text-base md:text-lg cursor-pointer hover:underline'>Ksh 30,000</h2>
-                                    <span className='text-slate-500 text-xs'>Per month</span>
-
-                                </div>
-                            </div> 
-                        </div>
-                        </section>
+                            ))}
+                        </section>       
                     </div>
                     <div>
                         <h2 className='text-slate-700 ml-16 md:ml-0 mb-4 font-semibold text-base lg:text-lg'>Recent Activity</h2>
