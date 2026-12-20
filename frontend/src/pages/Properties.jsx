@@ -56,7 +56,7 @@ function Properties(){
                  {/* Mobile Navigation */}
             {menuOpen && (
                 <nav className="md:hidden flex flex-col gap-5 px-5 py-4 mt-1 bg-white shadow-sm">
-                    <a href="#" className="hover:text-blue-300" onClick={() => setMenuOpen(false)}>Home</a>
+                    <a href="/" className="hover:text-blue-300" onClick={() => setMenuOpen(false)}>Home</a>
                     <a href="#" className="hover:text-blue-300" onClick={() => setMenuOpen(false)}>Properties</a>
                     <a href="#" className="hover:text-blue-300" onClick={() => setMenuOpen(false)}>Contact us</a>
 
